@@ -1,0 +1,5 @@
+{
+  "name": "WordChomp",
+  "description": "A juicy, educational Pac-Man style game where kids collect letters to spell words.",
+  "requestFramePermissions": []
+}
